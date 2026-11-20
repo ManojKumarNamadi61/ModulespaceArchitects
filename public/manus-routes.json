@@ -1,0 +1,9 @@
+{
+  "routes": [
+    { "path": "/", "title": "Module Space Architects — Home" },
+    { "path": "/works", "title": "Selected Work — Module Space Architects" },
+    { "path": "/works/:slug", "title": "Project — Module Space Architects" },
+    { "path": "/about", "title": "About — Module Space Architects" },
+    { "path": "/contact", "title": "Contact — Module Space Architects" }
+  ]
+}
